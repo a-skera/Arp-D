@@ -1,6 +1,6 @@
 ## How It Works
 
-ARP Sentinel consists of two main components:
+ARP-D consists of two main components:
 
 ### 1. Interface Detector
 
